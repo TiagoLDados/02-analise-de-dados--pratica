@@ -19,6 +19,5 @@ Pasta dedicada a relatórios, modelos de dados, medidas DAX e dashboards desenvo
 
 - Os ficheiros principais correspondem a modelos/relatórios do Power BI Desktop (`.pbix`), mantendo a numeração sequencial para facilitar a leitura cronológica.
 - O último item da listagem apresenta um ficheiro extra com o mesmo prefixo (`08--cbas-vendinha`), identificado como documento de apoio/texto na captura.
-- Antes de publicar atualizações no GitHub, convém confirmar se os ficheiros `.pbix` respeitam o limite de tamanho por ficheiro e remover dados sensíveis, caso existam.
 
 > **Status:** Em construção e evolução contínua de medidas, visuais e documentação.
